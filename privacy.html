@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - FunkyFalcon.xyz</title>
+    <link rel='shortcut icon' type='image/x-icon' href='favicon.ico' />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        
+        :root {
+            --falcon-primary: #8A2BE2;
+            --falcon-secondary: #4B0082;
+            --falcon-accent: #FF6B6B;
+            --falcon-light: #F8F9FF;
+            --falcon-dark: #2E0854;
+            --falcon-gradient: linear-gradient(135deg, var(--falcon-primary) 0%, var(--falcon-secondary) 100%);
+        }
+        
+        body {
+            font-family: 'Nunito', sans-serif;
+            background-color: var(--falcon-light);
+            color: #333;
+            overflow-x: hidden;
+        }
+        
+        .disclaimer {
+            background: var(--falcon-dark);
+            color: white;
+            padding: 8px 0;
+            text-align: center;
+            font-size: 14px;
+            border-bottom: 2px solid var(--falcon-accent);
+        }
+        
+        .navbar {
+            background-color: rgba(248, 249, 255, 0.98);
+            backdrop-filter: blur(10px);
+            padding: 15px 0;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 15px rgba(139, 43, 226, 0.1);
+        }
+        
+        .navbar-brand {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 28px;
+            color: var(--falcon-primary);
+        }
+        
+        .navbar-brand img {
+            height: 40px;
+            margin-right: 10px;
+        }
+        
+        .nav-link {
+            color: var(--falcon-dark) !important;
+            font-weight: 500;
+            margin: 0 10px;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:hover {
+            color: var(--falcon-accent) !important;
+            transform: translateY(-2px);
+        }
+
+        .btn-falcon {
+            background: var(--falcon-gradient);
+            border: none;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            color: white;
+            box-shadow: 0 4px 15px rgba(139, 43, 226, 0.3);
+        }
+        
+        .btn-falcon:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(139, 43, 226, 0.4);
+            color: white;
+            background: linear-gradient(to right, var(--falcon-secondary), var(--falcon-primary));
+        }
+        
+        .hero-section {
+            background: linear-gradient(135deg, var(--falcon-light) 0%, #E6E6FA 100%);
+            padding: 120px 0 100px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: var(--falcon-dark);
+        }
+        
+        .hero-subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            color: var(--falcon-secondary);
+        }
+        
+        .activity-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--falcon-gradient);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(139, 43, 226, 0.3);
+        }
+        
+        .activity-icon i {
+            font-size: 36px;
+            color: white;
+        }
+        
+        .activity-card:hover .activity-icon {
+            transform: translateY(-10px) rotate(10deg);
+            box-shadow: 0 15px 30px rgba(139, 43, 226, 0.4);
+        }
+        
+        .section-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 50px;
+            text-align: center;
+            position: relative;
+            color: var(--falcon-dark);
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--falcon-gradient);
+            border-radius: 2px;
+        }
+        
+        .features-section, .activities-section, .about-section, .faq-section {
+            padding: 100px 0;
+        }
+        
+        .features-section {
+            background-color: rgba(139, 43, 226, 0.05);
+        }
+        
+        .feature-card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            height: 100%;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            border: 1px solid rgba(139, 43, 226, 0.1);
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(139, 43, 226, 0.15);
+            border-color: rgba(139, 43, 226, 0.3);
+        }
+        
+        .activities-section {
+            background-color: rgba(255, 107, 107, 0.05);
+        }
+        
+        .about-section {
+            background: linear-gradient(to bottom, var(--falcon-light), #E6E6FA);
+        }
+        
+        .faq-section {
+            background-color: rgba(46, 8, 84, 0.05);
+        }
+        
+        .accordion-item {
+            background: white;
+            border: 1px solid rgba(139, 43, 226, 0.1);
+            border-radius: 15px;
+            margin-bottom: 15px;
+            overflow: hidden;
+        }
+        
+        .accordion-button {
+            background: transparent;
+            color: var(--falcon-primary);
+            font-weight: 600;
+            padding: 20px;
+        }
+        
+        .accordion-button:not(.collapsed) {
+            background: rgba(139, 43, 226, 0.05);
+            color: var(--falcon-primary);
+        }
+        
+        .accordion-body {
+            background: rgba(139, 43, 226, 0.03);
+            color: #333;
+        }
+        
+        .cta-section {
+            background: var(--falcon-gradient);
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .responsible-entertainment {
+            background: rgba(139, 43, 226, 0.03);
+            padding: 50px 0;
+            text-align: center;
+        }
+        
+        .responsible-entertainment h5 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            color: var(--falcon-primary);
+        }
+        
+        .responsible-logos {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .responsible-logos .logo-item {
+            width: 100px;
+            height: 60px;
+            background: white;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            border: 1px solid var(--falcon-primary);
+        }
+        
+        .responsible-logos .logo-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(139, 43, 226, 0.2);
+        }
+        
+        footer {
+            background: var(--falcon-light);
+            padding: 60px 0 30px;
+            border-top: 1px solid var(--falcon-primary);
+            color: var(--falcon-primary);
+        }
+        
+        .footer-links h6 {
+            color: var(--falcon-primary);
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        
+        .footer-links ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: #333;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .footer-links a:hover {
+            color: var(--falcon-accent);
+            padding-left: 5px;
+        }
+        
+        .copyright {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(139, 43, 226, 0.1);
+            color: #333;
+            font-size: 14px;
+        }
+        
+        /* Geometric elements */
+        .geometric-element {
+            position: absolute;
+            opacity: 0.1;
+            z-index: 0;
+        }
+        
+        .element-1 {
+            top: 20%;
+            right: 15%;
+            animation: pulse 6s infinite;
+            color: var(--falcon-primary);
+        }
+        
+        .element-2 {
+            bottom: 30%;
+            left: 10%;
+            animation: pulse 7s infinite 1s;
+            color: var(--falcon-secondary);
+        }
+        
+        .element-3 {
+            top: 40%;
+            left: 25%;
+            animation: pulse 8s infinite 2s;
+            color: var(--falcon-accent);
+        }
+        
+        /* Disclaimer-specific styles */
+        .disclaimer-content {
+            padding: 80px 0;
+        }
+        
+        .disclaimer-section {
+            margin-bottom: 50px;
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            border: 1px solid rgba(139, 43, 226, 0.1);
+        }
+        
+        .disclaimer-section h3 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--falcon-primary);
+            margin-bottom: 25px;
+            font-weight: 600;
+        }
+        
+        .disclaimer-section p, .disclaimer-section ul {
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+        
+        .disclaimer-section ul {
+            padding-left: 20px;
+        }
+        
+        .disclaimer-section li {
+            margin-bottom: 10px;
+        }
+        
+        .highlight {
+            background-color: rgba(139, 43, 226, 0.05);
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid var(--falcon-primary);
+            margin: 25px 0;
+        }
+        
+        /* Animations */
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 0.1; }
+            50% { transform: scale(1.1); opacity: 0.15; }
+            100% { transform: scale(1); opacity: 0.1; }
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        .floating {
+            animation: float 5s ease-in-out infinite;
+        }
+        
+        /* Wave divider */
+        .wave-divider {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            overflow: hidden;
+            line-height: 0;
+            transform: rotate(180deg);
+        }
+        
+        .wave-divider svg {
+            position: relative;
+            display: block;
+            width: calc(100% + 1.3px);
+            height: 50px;
+        }
+        
+        .wave-divider .shape-fill {
+            fill: var(--falcon-light);
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .responsible-logos {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .geometric-element {
+                display: none;
+            }
+            
+            .disclaimer-section {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Age Disclaimer -->
+    <div class="disclaimer">
+        <div class="container">
+            <p>For adults 18+ only. FunkyFalcon.xyz provides entertainment experiences only — no real-money gambling or real-world prizes are offered.</p>
+        </div>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M50,15 C70,15 85,30 85,50 C85,70 70,85 50,85 C30,85 15,70 15,50 C15,30 30,15 50,15 Z' fill='%238A2BE2'/><path d='M65,35 C75,40 80,50 75,60 C70,70 60,75 50,70 C40,65 35,55 40,45 C45,35 55,30 65,35 Z' fill='%234B0082'/><circle cx='60' cy='45' r='5' fill='white'/><circle cx='40' cy='45' r='5' fill='white'/><path d='M50,55 Q55,60 60,55' stroke='white' stroke-width='3' fill='none'/><path d='M30,30 L20,20 M70,30 L80,20' stroke='%234B0082' stroke-width='3'/></svg>" alt="Funky Falcon Logo">
+                FunkyFalcon.xyz
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="play.html">Entertainment</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="disclaimer.html">Disclaimer</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="terms.html">Terms</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="privacy.html">Privacy</a>
+                    </li>
+                </ul>
+                <a href="play.html" class="btn btn-falcon ms-lg-3">Launch Experience</a>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <i class="fas fa-diamond geometric-element element-1" style="font-size: 40px;"></i>
+        <i class="fas fa-circle geometric-element element-2" style="font-size: 30px;"></i>
+        <i class="fas fa-square geometric-element element-3" style="font-size: 50px;"></i>
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-12 hero-content text-center">
+                    <h1 class="hero-title">Privacy Policy</h1>
+                    <p class="hero-subtitle">Learn how we collect, use, and protect your information</p>
+                </div>
+            </div>
+        </div>
+        <div class="wave-divider">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill"></path>
+            </svg>
+        </div>
+    </section>
+    
+    <!-- Privacy Content -->
+    <section class="disclaimer-content">
+        <div class="container">
+            <div class="disclaimer-section">
+                <h3>Information Collection</h3>
+                <p>We collect minimal information necessary to provide our services. This may include:</p>
+                <ul>
+                    <li>Email addresses provided voluntarily</li>
+                    <li>Usage data for improving the platform</li>
+                    <li>Device and browser information</li>
+                </ul>
+            </div>
+
+            <div class="disclaimer-section">
+                <h3>Use of Information</h3>
+                <p>Collected information is used solely for:</p>
+                <ul>
+                    <li>Providing and improving FunkyFalcon.xyz services</li>
+                    <li>Communicating updates or support information</li>
+                    <li>Analyzing trends and user interactions to enhance the platform</li>
+                </ul>
+            </div>
+
+            <div class="disclaimer-section">
+                <h3>Cookies and Tracking</h3>
+                <p>We use cookies and similar technologies to improve user experience. You can control cookie usage through your browser settings. No sensitive personal information is collected via cookies.</p>
+            </div>
+
+            <div class="disclaimer-section">
+                <h3>Data Sharing</h3>
+                <p>We do not sell or rent your personal information. Information may be shared with trusted third parties only when necessary for:</p>
+                <ul>
+                    <li>Legal compliance</li>
+                    <li>Platform maintenance or analytics services</li>
+                    <li>Providing support services</li>
+                </ul>
+            </div>
+
+            <div class="disclaimer-section">
+                <h3>Data Security</h3>
+                <p>We implement reasonable security measures to protect your information. However, no system is completely secure, and we cannot guarantee absolute protection against unauthorized access.</p>
+            </div>
+
+            <div class="disclaimer-section">
+                <h3>Changes to Privacy Policy</h3>
+                <p>We may update this Privacy Policy from time to time. Updates will be posted on this page, and continued use of the platform indicates acceptance of the changes.</p>
+            </div>
+
+            <div class="disclaimer-section">
+                <h3>Contact Information</h3>
+                <p>If you have questions regarding this Privacy Policy, please contact us at:</p>
+                <p>Email: <a href="mailto:support@funkyfalcon.xyz">support@funkyfalcon.xyz</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Responsible Entertainment -->
+    <section class="responsible-entertainment">
+        <div class="container">
+            <h5>Responsible Entertainment</h5>
+            <div class="responsible-logos">
+                <div class="logo-item">
+                    <i class="fas fa-user-shield fa-2x" style="color: #8A2BE2;"></i>
+                </div>
+                <div class="logo-item">
+                    <i class="fas fa-clock fa-2x" style="color: #8A2BE2;"></i>
+                </div>
+                <div class="logo-item">
+                    <i class="fas fa-heart fa-2x" style="color: #8A2BE2;"></i>
+                </div>
+            </div>
+            <p class="mt-4">We promote responsible entertainment and encourage our users to take breaks and enjoy our experiences in moderation.</p>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h4 class="navbar-brand">FunkyFalcon.xyz</h4>
+                    <p class="mt-3">A creative entertainment platform designed for mental challenges and pure enjoyment.</p>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <div class="footer-links">
+                        <h6>Navigation</h6>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="play.html">Entertainment</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#features">Features</a></li>
+                            <li><a href="#faq">FAQ</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 mb-4">
+                    <div class="footer-links">
+                        <h6>Legal</h6>
+                        <ul>
+                            <li><a href="terms.html">Terms of Service</a></li>
+                            <li><a href="privacy.html">Privacy Policy</a></li>
+                            <li><a href="responsible.html">Responsible Entertainment</a></li>
+                            <li><a href="disclaimer.html">Disclaimer</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 mb-4">
+                    <div class="footer-links">
+                        <h6>Contact & Support</h6>
+                        <p>Email: <a href="mailto:support@funkyfalcon.xyz">support@funkyfalcon.xyz</a></p>
+                        <div class="social-icons mt-3">
+                            <a href="#" class="me-2"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="me-2"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="me-2"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright text-center">
+                <p>For adults 18+ only. FunkyFalcon.xyz provides entertainment experiences only — no real-money gambling or real-world prizes are offered.</p>
+                <p>© 2025 FunkyFalcon.xyz. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Add navbar background on scroll
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.style.backgroundColor = 'rgba(248, 249, 255, 0.98)';
+                navbar.style.padding = '10px 0';
+            } else {
+                navbar.style.backgroundColor = 'rgba(248, 249, 255, 0.98)';
+                navbar.style.padding = '15px 0';
+            }
+        });
+        
+        // Add animation to elements when they come into view
+        document.addEventListener('DOMContentLoaded', function() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = 1;
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            // Set initial state for animated elements
+            document.querySelectorAll('.activity-card, .feature-card').forEach(card => {
+                card.style.opacity = 0;
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                observer.observe(card);
+            });
+            
+            // Create additional geometric elements
+            for (let i = 0; i < 15; i++) {
+                const element = document.createElement('i');
+                const elements = ['fa-diamond', 'fa-circle', 'fa-square', 'fa-star'];
+                element.className = `fas ${elements[Math.floor(Math.random() * elements.length)]} geometric-element`;
+                element.style.top = Math.random() * 100 + '%';
+                element.style.left = Math.random() * 100 + '%';
+                element.style.animation = `pulse ${6 + Math.random() * 4}s infinite ${Math.random() * 3}s`;
+                element.style.fontSize = (20 + Math.random() * 30) + 'px';
+                const colors = ['#8A2BE2', '#4B0082', '#FF6B6B'];
+                element.style.color = colors[Math.floor(Math.random() * colors.length)];
+                document.querySelector('.hero-section').appendChild(element);
+            }
+        });
+    </script>
+</body>
+</html>
